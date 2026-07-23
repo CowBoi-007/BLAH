@@ -1,2 +1,2 @@
 # BLAH
-just fun it is
+just fun it is!
