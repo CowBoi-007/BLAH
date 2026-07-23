@@ -1,2 +1,2 @@
 # BLAH
-just
+just fun
